@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:53:54.060Z",
+  "generated_at": "2026-12-19T07:54:01.427Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -555,6 +555,19 @@
       "last_pushed_at": "2026-12-19T07:53:52.704Z",
       "language": "python",
       "lines": 16
+    },
+    "problem:807": {
+      "kind": "problem",
+      "id": "807",
+      "title": "Random Forest Fit from Scratch",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/807",
+      "path": "problems/0807-random-forest-fit-from-scratch",
+      "first_solved_at": "2026-12-19T07:54:00.106Z",
+      "last_pushed_at": "2026-12-19T07:54:00.106Z",
+      "language": "python",
+      "lines": 86
     }
   }
 }
