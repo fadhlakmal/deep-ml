@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:47:52.543Z",
+  "generated_at": "2026-12-19T07:48:05.266Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -386,6 +386,19 @@
       "last_pushed_at": "2026-12-19T07:47:51.022Z",
       "language": "python",
       "lines": 7
+    },
+    "problem:2195": {
+      "kind": "problem",
+      "id": "2195",
+      "title": "Distance to the Previous and Next True, Vectorized",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/2195",
+      "path": "problems/2195-distance-to-the-previous-and-next-true-vectorized",
+      "first_solved_at": "2026-12-19T07:48:03.916Z",
+      "last_pushed_at": "2026-12-19T07:48:03.916Z",
+      "language": "python",
+      "lines": 17
     }
   }
 }
