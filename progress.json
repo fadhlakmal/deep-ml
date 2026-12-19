@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:21:03.433Z",
+  "generated_at": "2026-12-19T07:41:00.602Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -232,6 +232,17 @@
       "path": "math/0132-adam-bias-correction",
       "first_solved_at": "2026-12-19T07:21:01.977Z",
       "last_pushed_at": "2026-12-19T07:21:01.977Z"
+    },
+    "math:274": {
+      "kind": "math",
+      "id": "274",
+      "title": "Why AdamW Decouples Weight Decay from the Gradient",
+      "difficulty": "medium",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/274",
+      "path": "math/0274-why-adamw-decouples-weight-decay-from-the-gradient",
+      "first_solved_at": "2026-12-19T07:40:59.251Z",
+      "last_pushed_at": "2026-12-19T07:40:59.251Z"
     }
   }
 }

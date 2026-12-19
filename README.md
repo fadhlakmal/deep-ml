@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**18** solved · 15 problems · 2 labs · 1 math · 0 intuition
+**19** solved · 15 problems · 2 labs · 2 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -40,6 +40,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | | Difficulty | Solved | |
 | --- | --- | --- | --- |
 | [Adam Bias Correction](https://www.deep-ml.com/math-problems/132) | medium | 2026-12-19 | [solution](math/0132-adam-bias-correction) |
+| [Why AdamW Decouples Weight Decay from the Gradient](https://www.deep-ml.com/math-problems/274) | medium | 2026-12-19 | [solution](math/0274-why-adamw-decouples-weight-decay-from-the-gradient) |
 
 ---
 
