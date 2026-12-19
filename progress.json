@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:46:13.002Z",
+  "generated_at": "2026-12-19T07:47:14.031Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -347,6 +347,19 @@
       "last_pushed_at": "2026-12-19T07:46:11.649Z",
       "language": "python",
       "lines": 9
+    },
+    "problem:1281": {
+      "kind": "problem",
+      "id": "1281",
+      "title": "Tensor Puzzle: Sequence Mask by Lengths",
+      "difficulty": "medium",
+      "category": "Deep Learning",
+      "url": "https://www.deep-ml.com/problems/1281",
+      "path": "problems/1281-tensor-puzzle-sequence-mask-by-lengths",
+      "first_solved_at": "2026-12-19T07:47:11.602Z",
+      "last_pushed_at": "2026-12-19T07:47:11.602Z",
+      "language": "python",
+      "lines": 8
     }
   }
 }
