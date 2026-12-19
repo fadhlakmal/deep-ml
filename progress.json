@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:53:38.657Z",
+  "generated_at": "2026-12-19T07:53:54.060Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -542,6 +542,19 @@
       "last_pushed_at": "2026-12-19T07:53:37.293Z",
       "language": "python",
       "lines": 12
+    },
+    "problem:277": {
+      "kind": "problem",
+      "id": "277",
+      "title": "Calculate AUC (Area Under ROC Curve)",
+      "difficulty": "medium",
+      "category": "Machine Learning",
+      "url": "https://www.deep-ml.com/problems/277",
+      "path": "problems/0277-calculate-auc-area-under-roc-curve",
+      "first_solved_at": "2026-12-19T07:53:52.704Z",
+      "last_pushed_at": "2026-12-19T07:53:52.704Z",
+      "language": "python",
+      "lines": 16
     }
   }
 }
