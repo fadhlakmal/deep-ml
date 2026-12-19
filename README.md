@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**51** solved · 47 problems · 2 labs · 2 math · 0 intuition
+**52** solved · 48 problems · 2 labs · 2 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -41,6 +41,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Tensor Puzzle: Upper-Triangular Ones Matrix](https://www.deep-ml.com/problems/1273) | easy | 2026-12-19 | [solution](problems/1273-tensor-puzzle-upper-triangular-ones-matrix) |
 | [Backpropagation Gradients for a Dense Layer](https://www.deep-ml.com/problems/1076) | medium | 2026-12-19 | [solution](problems/1076-backpropagation-gradients-for-a-dense-layer) |
 | [Calculate AUC (Area Under ROC Curve)](https://www.deep-ml.com/problems/277) | medium | 2026-12-19 | [solution](problems/0277-calculate-auc-area-under-roc-curve) |
+| [Calculate Number of Parameters in Neural Network](https://www.deep-ml.com/problems/291) | medium | 2026-12-19 | [solution](problems/0291-calculate-number-of-parameters-in-neural-network) |
 | [Chain Rule for Composite Functions](https://www.deep-ml.com/problems/214) | medium | 2026-12-19 | [solution](problems/0214-chain-rule-for-composite-functions) |
 | [Distance to the Previous and Next True, Vectorized](https://www.deep-ml.com/problems/2195) | medium | 2026-12-19 | [solution](problems/2195-distance-to-the-previous-and-next-true-vectorized) |
 | [Gradient of a Weighted Sum of Squares](https://www.deep-ml.com/problems/1223) | medium | 2026-12-16 | [solution](problems/1223-gradient-of-a-weighted-sum-of-squares) |
