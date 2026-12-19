@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:51:55.663Z",
+  "generated_at": "2026-12-19T07:52:38.653Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -487,7 +487,7 @@
       "url": "https://www.deep-ml.com/problems/14",
       "path": "problems/0014-linear-regression-using-normal-equation",
       "first_solved_at": "2026-12-19T07:51:54.300Z",
-      "last_pushed_at": "2026-12-19T07:51:54.300Z",
+      "last_pushed_at": "2026-12-19T07:52:37.131Z",
       "language": "python",
       "lines": 7
     }
