@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:45:31.891Z",
+  "generated_at": "2026-12-19T07:45:40.277Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -306,6 +306,19 @@
       "path": "problems/1272-tensor-puzzle-identity-matrix-from-comparisons",
       "first_solved_at": "2026-12-19T07:45:30.485Z",
       "last_pushed_at": "2026-12-19T07:45:30.485Z",
+      "language": "python",
+      "lines": 9
+    },
+    "problem:1273": {
+      "kind": "problem",
+      "id": "1273",
+      "title": "Tensor Puzzle: Upper-Triangular Ones Matrix",
+      "difficulty": "easy",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/1273",
+      "path": "problems/1273-tensor-puzzle-upper-triangular-ones-matrix",
+      "first_solved_at": "2026-12-19T07:45:38.827Z",
+      "last_pushed_at": "2026-12-19T07:45:38.827Z",
       "language": "python",
       "lines": 9
     }
