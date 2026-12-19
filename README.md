@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**35** solved · 31 problems · 2 labs · 2 math · 0 intuition
+**36** solved · 32 problems · 2 labs · 2 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -37,6 +37,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Implement a Custom `autograd.Function`](https://www.deep-ml.com/problems/903) | medium | 2026-12-17 | [solution](problems/0903-implement-a-custom-autograd-function) |
 | [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-19 | [solution](problems/0009-matrix-times-matrix) |
 | [One Training Step](https://www.deep-ml.com/problems/1219) | medium | 2026-12-17 | [solution](problems/1219-one-training-step) |
+| [Partial Derivatives of Multivariable Functions](https://www.deep-ml.com/problems/215) | medium | 2026-12-19 | [solution](problems/0215-partial-derivatives-of-multivariable-functions) |
 | [Tensor Puzzle: Bincount by Scatter-Add](https://www.deep-ml.com/problems/1282) | medium | 2026-12-19 | [solution](problems/1282-tensor-puzzle-bincount-by-scatter-add) |
 | [Tensor Puzzle: Compress — Keep True Positions](https://www.deep-ml.com/problems/1279) | medium | 2026-12-19 | [solution](problems/1279-tensor-puzzle-compress-keep-true-positions) |
 | [Tensor Puzzle: Cumulative Sum via Triangular Matmul](https://www.deep-ml.com/problems/1274) | medium | 2026-12-19 | [solution](problems/1274-tensor-puzzle-cumulative-sum-via-triangular-matmul) |
