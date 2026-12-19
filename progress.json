@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:02:35.418Z",
+  "generated_at": "2026-12-19T08:02:54.003Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -36,7 +36,7 @@
       "url": "https://www.deep-ml.com/problems/882",
       "path": "problems/0882-add-a-bias-vector-to-a-batch-via-broadcasting",
       "first_solved_at": "2026-12-16T06:09:44.775Z",
-      "last_pushed_at": "2026-12-16T06:09:44.775Z",
+      "last_pushed_at": "2026-12-19T08:02:52.483Z",
       "language": "python",
       "lines": 6
     },
