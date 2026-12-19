@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**32** solved · 28 problems · 2 labs · 2 math · 0 intuition
+**33** solved · 29 problems · 2 labs · 2 math · 0 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -33,6 +33,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Distance to the Previous and Next True, Vectorized](https://www.deep-ml.com/problems/2195) | medium | 2026-12-19 | [solution](problems/2195-distance-to-the-previous-and-next-true-vectorized) |
 | [Gradient of a Weighted Sum of Squares](https://www.deep-ml.com/problems/1223) | medium | 2026-12-16 | [solution](problems/1223-gradient-of-a-weighted-sum-of-squares) |
 | [Implement a Custom `autograd.Function`](https://www.deep-ml.com/problems/903) | medium | 2026-12-17 | [solution](problems/0903-implement-a-custom-autograd-function) |
+| [Matrix times Matrix ](https://www.deep-ml.com/problems/9) | medium | 2026-12-19 | [solution](problems/0009-matrix-times-matrix) |
 | [One Training Step](https://www.deep-ml.com/problems/1219) | medium | 2026-12-17 | [solution](problems/1219-one-training-step) |
 | [Tensor Puzzle: Bincount by Scatter-Add](https://www.deep-ml.com/problems/1282) | medium | 2026-12-19 | [solution](problems/1282-tensor-puzzle-bincount-by-scatter-add) |
 | [Tensor Puzzle: Compress — Keep True Positions](https://www.deep-ml.com/problems/1279) | medium | 2026-12-19 | [solution](problems/1279-tensor-puzzle-compress-keep-true-positions) |

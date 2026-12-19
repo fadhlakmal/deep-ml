@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T07:50:17.143Z",
+  "generated_at": "2026-12-19T07:50:25.489Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -412,6 +412,19 @@
       "last_pushed_at": "2026-12-19T07:50:15.657Z",
       "language": "python",
       "lines": 13
+    },
+    "problem:9": {
+      "kind": "problem",
+      "id": "9",
+      "title": "Matrix times Matrix ",
+      "difficulty": "medium",
+      "category": "Linear Algebra",
+      "url": "https://www.deep-ml.com/problems/9",
+      "path": "problems/0009-matrix-times-matrix",
+      "first_solved_at": "2026-12-19T07:50:24.118Z",
+      "last_pushed_at": "2026-12-19T07:50:24.118Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
