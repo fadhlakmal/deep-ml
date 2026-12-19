@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:03:55.312Z",
+  "generated_at": "2026-12-19T08:06:55.867Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -685,6 +685,17 @@
       "last_pushed_at": "2026-12-19T07:58:41.698Z",
       "language": "python",
       "lines": 27
+    },
+    "math:234": {
+      "kind": "math",
+      "id": "234",
+      "title": "The Transformer Learning-Rate Schedule",
+      "difficulty": "easy",
+      "category": "Deep Learning Theory",
+      "url": "https://www.deep-ml.com/math-problems/234",
+      "path": "math/0234-the-transformer-learning-rate-schedule",
+      "first_solved_at": "2026-12-19T08:06:54.359Z",
+      "last_pushed_at": "2026-12-19T08:06:54.359Z"
     }
   }
 }
