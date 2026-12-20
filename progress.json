@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-20T12:58:58.581Z",
+  "generated_at": "2026-12-20T13:44:42.538Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -735,6 +735,19 @@
       "last_pushed_at": "2026-12-20T12:58:52.407Z",
       "language": "python",
       "lines": 11
+    },
+    "intuition:dont-depend-on-neighbours": {
+      "kind": "intuition",
+      "id": "dont-depend-on-neighbours",
+      "title": "Don’t depend on the neighbours",
+      "difficulty": "easy",
+      "category": "Inside a neural network",
+      "url": "https://www.deep-ml.com/intuition/dont-depend-on-neighbours",
+      "path": "intuition/dont-depend-on-neighbours-don-t-depend-on-the-neighbours",
+      "first_solved_at": "2026-12-20T13:44:37.893Z",
+      "last_pushed_at": "2026-12-20T13:44:37.893Z",
+      "language": "python",
+      "lines": 10
     }
   }
 }
