@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-19T08:06:55.867Z",
+  "generated_at": "2026-12-20T12:27:53.143Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -696,6 +696,19 @@
       "path": "math/0234-the-transformer-learning-rate-schedule",
       "first_solved_at": "2026-12-19T08:06:54.359Z",
       "last_pushed_at": "2026-12-19T08:06:54.359Z"
+    },
+    "intuition:smooth-the-noise": {
+      "kind": "intuition",
+      "id": "smooth-the-noise",
+      "title": "Smooth the noise",
+      "difficulty": "easy",
+      "category": "Learning from mistakes",
+      "url": "https://www.deep-ml.com/intuition/smooth-the-noise",
+      "path": "intuition/smooth-the-noise-smooth-the-noise",
+      "first_solved_at": "2026-12-20T12:27:49.625Z",
+      "last_pushed_at": "2026-12-20T12:27:49.625Z",
+      "language": "python",
+      "lines": 7
     }
   }
 }
