@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-21T07:04:37.099Z",
+  "generated_at": "2026-12-22T06:59:51.068Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -826,6 +826,19 @@
       "last_pushed_at": "2026-12-21T07:04:31.507Z",
       "language": "python",
       "lines": 18
+    },
+    "problem:910": {
+      "kind": "problem",
+      "id": "910",
+      "title": "Cosine LR Schedule with Linear Warmup",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/910",
+      "path": "problems/0910-cosine-lr-schedule-with-linear-warmup",
+      "first_solved_at": "2026-12-22T06:59:50.173Z",
+      "last_pushed_at": "2026-12-22T06:59:50.173Z",
+      "language": "python",
+      "lines": 11
     }
   }
 }
