@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**73** solved · 62 problems · 3 labs · 3 math · 5 intuition
+**74** solved · 63 problems · 3 labs · 3 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -66,6 +66,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [One Adam Update Step](https://www.deep-ml.com/problems/1236) | medium | 2026-12-21 | [solution](problems/1236-one-adam-update-step) |
 | [One Training Step](https://www.deep-ml.com/problems/1219) | medium | 2026-12-17 | [solution](problems/1219-one-training-step) |
 | [Partial Derivatives of Multivariable Functions](https://www.deep-ml.com/problems/215) | medium | 2026-12-19 | [solution](problems/0215-partial-derivatives-of-multivariable-functions) |
+| [Preflight Checks Before a Long Training Run: Output Shape, Loss at Init, Overfit One Batch](https://www.deep-ml.com/problems/2346) | medium | 2026-12-24 | [solution](problems/2346-preflight-checks-before-a-long-training-run-output-shape-loss-at-init-overfit-one-batch) |
 | [Random Forest Fit from Scratch](https://www.deep-ml.com/problems/807) | medium | 2026-12-19 | [solution](problems/0807-random-forest-fit-from-scratch) |
 | [Single Neuron with Backpropagation](https://www.deep-ml.com/problems/25) | medium | 2026-12-19 | [solution](problems/0025-single-neuron-with-backpropagation) |
 | [Tensor Puzzle: Bincount by Scatter-Add](https://www.deep-ml.com/problems/1282) | medium | 2026-12-19 | [solution](problems/1282-tensor-puzzle-bincount-by-scatter-add) |

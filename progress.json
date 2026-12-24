@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-24T06:11:01.979Z",
+  "generated_at": "2026-12-24T06:56:06.395Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -943,6 +943,19 @@
       "last_pushed_at": "2026-12-24T06:11:01.155Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:2346": {
+      "kind": "problem",
+      "id": "2346",
+      "title": "Preflight Checks Before a Long Training Run: Output Shape, Loss at Init, Overfit One Batch",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/2346",
+      "path": "problems/2346-preflight-checks-before-a-long-training-run-output-shape-loss-at-init-overfit-one-batch",
+      "first_solved_at": "2026-12-24T06:56:05.383Z",
+      "last_pushed_at": "2026-12-24T06:56:05.383Z",
+      "language": "python",
+      "lines": 54
     }
   }
 }
