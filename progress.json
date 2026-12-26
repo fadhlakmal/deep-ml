@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:26:39.602Z",
+  "generated_at": "2026-12-26T06:44:27.797Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -995,6 +995,19 @@
       "last_pushed_at": "2026-12-26T06:26:35.053Z",
       "language": "python",
       "lines": 82
+    },
+    "lab:7": {
+      "kind": "lab",
+      "id": "7",
+      "title": "MNIST: Fix Very Deep Network Training",
+      "difficulty": "medium",
+      "category": "Network Optimization",
+      "url": "https://www.deep-ml.com/labs/7",
+      "path": "labs/0007-mnist-fix-very-deep-network-training",
+      "first_solved_at": "2026-12-26T06:44:23.390Z",
+      "last_pushed_at": "2026-12-26T06:44:23.390Z",
+      "language": "python",
+      "lines": 68
     }
   }
 }
