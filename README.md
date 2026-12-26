@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**76** solved · 65 problems · 3 labs · 3 math · 5 intuition
+**77** solved · 66 problems · 3 labs · 3 math · 5 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -55,6 +55,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Chain Rule for Composite Functions](https://www.deep-ml.com/problems/214) | medium | 2026-12-19 | [solution](problems/0214-chain-rule-for-composite-functions) |
 | [Distance to the Previous and Next True, Vectorized](https://www.deep-ml.com/problems/2195) | medium | 2026-12-19 | [solution](problems/2195-distance-to-the-previous-and-next-true-vectorized) |
 | [Dropout in Train vs Eval Mode](https://www.deep-ml.com/problems/1230) | medium | 2026-12-22 | [solution](problems/1230-dropout-in-train-vs-eval-mode) |
+| [Fix the Bugs: A Tiny Transformer Language Model and Its Training Loop](https://www.deep-ml.com/problems/2275) | medium | 2026-12-26 | [solution](problems/2275-fix-the-bugs-a-tiny-transformer-language-model-and-its-training-loop) |
 | [Gradient Clipping by Norm](https://www.deep-ml.com/problems/909) | medium | 2026-12-21 | [solution](problems/0909-gradient-clipping-by-norm) |
 | [Gradient of a Weighted Sum of Squares](https://www.deep-ml.com/problems/1223) | medium | 2026-12-16 | [solution](problems/1223-gradient-of-a-weighted-sum-of-squares) |
 | [Implement a Custom `autograd.Function`](https://www.deep-ml.com/problems/903) | medium | 2026-12-17 | [solution](problems/0903-implement-a-custom-autograd-function) |
