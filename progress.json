@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-26T06:51:24.847Z",
+  "generated_at": "2026-12-27T06:39:02.192Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -1021,6 +1021,19 @@
       "last_pushed_at": "2026-12-26T06:51:20.446Z",
       "language": "python",
       "lines": 6
+    },
+    "problem:2345": {
+      "kind": "problem",
+      "id": "2345",
+      "title": "Reproducible Training: Seed the Init, the Data Order and Dropout, Then Prove Two Runs Match",
+      "difficulty": "easy",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/2345",
+      "path": "problems/2345-reproducible-training-seed-the-init-the-data-order-and-dropout-then-prove-two-runs-match",
+      "first_solved_at": "2026-12-27T06:39:01.611Z",
+      "last_pushed_at": "2026-12-27T06:39:01.611Z",
+      "language": "python",
+      "lines": 47
     }
   }
 }

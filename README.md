@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**79** solved · 66 problems · 4 labs · 3 math · 6 intuition
+**80** solved · 67 problems · 4 labs · 3 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -38,6 +38,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Linear Regression Using Normal Equation](https://www.deep-ml.com/problems/14) | easy | 2026-12-19 | [solution](problems/0014-linear-regression-using-normal-equation) |
 | [Momentum Optimizer](https://www.deep-ml.com/problems/146) | easy | 2026-12-21 | [solution](problems/0146-momentum-optimizer) |
 | [One SGD Update Step](https://www.deep-ml.com/problems/1234) | easy | 2026-12-21 | [solution](problems/1234-one-sgd-update-step) |
+| [Reproducible Training: Seed the Init, the Data Order and Dropout, Then Prove Two Runs Match](https://www.deep-ml.com/problems/2345) | easy | 2026-12-27 | [solution](problems/2345-reproducible-training-seed-the-init-the-data-order-and-dropout-then-prove-two-runs-match) |
 | [Reshape and Transpose a Tensor](https://www.deep-ml.com/problems/1221) | easy | 2026-12-16 | [solution](problems/1221-reshape-and-transpose-a-tensor) |
 | [Save and Load Model Weights with state_dict](https://www.deep-ml.com/problems/888) | easy | 2026-12-17 | [solution](problems/0888-save-and-load-model-weights-with-state-dict) |
 | [Single Neuron](https://www.deep-ml.com/problems/24) | easy | 2026-12-19 | [solution](problems/0024-single-neuron) |
