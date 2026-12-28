@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-27T07:00:47.416Z",
+  "generated_at": "2026-12-28T06:31:53.695Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -1073,6 +1073,19 @@
       "last_pushed_at": "2026-12-27T07:00:46.564Z",
       "language": "python",
       "lines": 19
+    },
+    "problem:1342": {
+      "kind": "problem",
+      "id": "1342",
+      "title": "Trade Compute for Memory with Gradient Checkpointing",
+      "difficulty": "hard",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1342",
+      "path": "problems/1342-trade-compute-for-memory-with-gradient-checkpointing",
+      "first_solved_at": "2026-12-28T06:31:51.455Z",
+      "last_pushed_at": "2026-12-28T06:31:51.455Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }

@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**83** solved · 70 problems · 4 labs · 3 math · 6 intuition
+**84** solved · 71 problems · 4 labs · 3 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -82,6 +82,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Tensor Puzzle: Flatten a Matrix by Indexing](https://www.deep-ml.com/problems/1284) | medium | 2026-12-19 | [solution](problems/1284-tensor-puzzle-flatten-a-matrix-by-indexing) |
 | [Tensor Puzzle: Sequence Mask by Lengths](https://www.deep-ml.com/problems/1281) | medium | 2026-12-19 | [solution](problems/1281-tensor-puzzle-sequence-mask-by-lengths) |
 | [Two-Layer MLP Forward Pass](https://www.deep-ml.com/problems/1225) | medium | 2026-12-16 | [solution](problems/1225-two-layer-mlp-forward-pass) |
+| [Trade Compute for Memory with Gradient Checkpointing](https://www.deep-ml.com/problems/1342) | hard | 2026-12-28 | [solution](problems/1342-trade-compute-for-memory-with-gradient-checkpointing) |
 
 ## Labs
 
