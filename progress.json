@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T06:57:28.364Z",
+  "generated_at": "2026-12-28T07:11:00.200Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -1099,6 +1099,19 @@
       "last_pushed_at": "2026-12-28T06:57:25.133Z",
       "language": "python",
       "lines": 28
+    },
+    "problem:1343": {
+      "kind": "problem",
+      "id": "1343",
+      "title": "Parameter Groups and Freezing for Transfer Learning",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1343",
+      "path": "problems/1343-parameter-groups-and-freezing-for-transfer-learning",
+      "first_solved_at": "2026-12-28T07:10:57.808Z",
+      "last_pushed_at": "2026-12-28T07:10:57.808Z",
+      "language": "python",
+      "lines": 30
     }
   }
 }

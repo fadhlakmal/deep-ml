@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**85** solved · 72 problems · 4 labs · 3 math · 6 intuition
+**86** solved · 73 problems · 4 labs · 3 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -73,6 +73,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Numerically Stable Cross-Entropy](https://www.deep-ml.com/problems/914) | medium | 2026-12-24 | [solution](problems/0914-numerically-stable-cross-entropy) |
 | [One Adam Update Step](https://www.deep-ml.com/problems/1236) | medium | 2026-12-21 | [solution](problems/1236-one-adam-update-step) |
 | [One Training Step](https://www.deep-ml.com/problems/1219) | medium | 2026-12-17 | [solution](problems/1219-one-training-step) |
+| [Parameter Groups and Freezing for Transfer Learning](https://www.deep-ml.com/problems/1343) | medium | 2026-12-28 | [solution](problems/1343-parameter-groups-and-freezing-for-transfer-learning) |
 | [Partial Derivatives of Multivariable Functions](https://www.deep-ml.com/problems/215) | medium | 2026-12-19 | [solution](problems/0215-partial-derivatives-of-multivariable-functions) |
 | [Preflight Checks Before a Long Training Run: Output Shape, Loss at Init, Overfit One Batch](https://www.deep-ml.com/problems/2346) | medium | 2026-12-24 | [solution](problems/2346-preflight-checks-before-a-long-training-run-output-shape-loss-at-init-overfit-one-batch) |
 | [Random Forest Fit from Scratch](https://www.deep-ml.com/problems/807) | medium | 2026-12-19 | [solution](problems/0807-random-forest-fit-from-scratch) |
