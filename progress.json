@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:11:00.200Z",
+  "generated_at": "2026-12-28T07:38:31.363Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -1112,6 +1112,19 @@
       "last_pushed_at": "2026-12-28T07:10:57.808Z",
       "language": "python",
       "lines": 30
+    },
+    "problem:1348": {
+      "kind": "problem",
+      "id": "1348",
+      "title": "A collate_fn for Variable-Length Sequences",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1348",
+      "path": "problems/1348-a-collate-fn-for-variable-length-sequences",
+      "first_solved_at": "2026-12-28T07:38:28.825Z",
+      "last_pushed_at": "2026-12-28T07:38:28.825Z",
+      "language": "python",
+      "lines": 23
     }
   }
 }
