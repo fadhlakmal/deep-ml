@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**88** solved · 75 problems · 4 labs · 3 math · 6 intuition
+**89** solved · 76 problems · 4 labs · 3 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -51,6 +51,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Tensor Puzzle: Upper-Triangular Ones Matrix](https://www.deep-ml.com/problems/1273) | easy | 2026-12-19 | [solution](problems/1273-tensor-puzzle-upper-triangular-ones-matrix) |
 | [Update-to-Data Ratio: Which Layers Train Too Fast?](https://www.deep-ml.com/problems/1997) | easy | 2026-12-25 | [solution](problems/1997-update-to-data-ratio-which-layers-train-too-fast) |
 | [A collate_fn for Variable-Length Sequences](https://www.deep-ml.com/problems/1348) | medium | 2026-12-28 | [solution](problems/1348-a-collate-fn-for-variable-length-sequences) |
+| [Average Gradients Across Replicas (DDP All-Reduce)](https://www.deep-ml.com/problems/1350) | medium | 2026-12-29 | [solution](problems/1350-average-gradients-across-replicas-ddp-all-reduce) |
 | [Backpropagation Gradients for a Dense Layer](https://www.deep-ml.com/problems/1076) | medium | 2026-12-19 | [solution](problems/1076-backpropagation-gradients-for-a-dense-layer) |
 | [BatchNorm1d Forward in Eval Mode](https://www.deep-ml.com/problems/1231) | medium | 2026-12-22 | [solution](problems/1231-batchnorm1d-forward-in-eval-mode) |
 | [Calculate AUC (Area Under ROC Curve)](https://www.deep-ml.com/problems/277) | medium | 2026-12-19 | [solution](problems/0277-calculate-auc-area-under-roc-curve) |

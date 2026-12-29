@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-29T05:18:27.944Z",
+  "generated_at": "2026-12-29T05:51:29.559Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -1138,6 +1138,19 @@
       "last_pushed_at": "2026-12-29T05:18:27.091Z",
       "language": "python",
       "lines": 13
+    },
+    "problem:1350": {
+      "kind": "problem",
+      "id": "1350",
+      "title": "Average Gradients Across Replicas (DDP All-Reduce)",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1350",
+      "path": "problems/1350-average-gradients-across-replicas-ddp-all-reduce",
+      "first_solved_at": "2026-12-29T05:51:27.840Z",
+      "last_pushed_at": "2026-12-29T05:51:27.840Z",
+      "language": "python",
+      "lines": 20
     }
   }
 }
