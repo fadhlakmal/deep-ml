@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-28T07:38:31.363Z",
+  "generated_at": "2026-12-29T05:18:27.944Z",
   "items": {
     "problem:1220": {
       "kind": "problem",
@@ -1125,6 +1125,19 @@
       "last_pushed_at": "2026-12-28T07:38:28.825Z",
       "language": "python",
       "lines": 23
+    },
+    "problem:1349": {
+      "kind": "problem",
+      "id": "1349",
+      "title": "Class-Balanced Sampling with WeightedRandomSampler",
+      "difficulty": "medium",
+      "category": "Pytorch",
+      "url": "https://www.deep-ml.com/problems/1349",
+      "path": "problems/1349-class-balanced-sampling-with-weightedrandomsampler",
+      "first_solved_at": "2026-12-29T05:18:27.091Z",
+      "last_pushed_at": "2026-12-29T05:18:27.091Z",
+      "language": "python",
+      "lines": 13
     }
   }
 }

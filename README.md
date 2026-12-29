@@ -2,7 +2,7 @@
 
 My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solution here was written by hand.
 
-**87** solved · 74 problems · 4 labs · 3 math · 6 intuition
+**88** solved · 75 problems · 4 labs · 3 math · 6 intuition
 
 ![Coverage](./coverage.svg)
 
@@ -56,6 +56,7 @@ My machine learning practice from [Deep-ML](https://www.deep-ml.com). Every solu
 | [Calculate AUC (Area Under ROC Curve)](https://www.deep-ml.com/problems/277) | medium | 2026-12-19 | [solution](problems/0277-calculate-auc-area-under-roc-curve) |
 | [Calculate Number of Parameters in Neural Network](https://www.deep-ml.com/problems/291) | medium | 2026-12-19 | [solution](problems/0291-calculate-number-of-parameters-in-neural-network) |
 | [Chain Rule for Composite Functions](https://www.deep-ml.com/problems/214) | medium | 2026-12-19 | [solution](problems/0214-chain-rule-for-composite-functions) |
+| [Class-Balanced Sampling with WeightedRandomSampler](https://www.deep-ml.com/problems/1349) | medium | 2026-12-29 | [solution](problems/1349-class-balanced-sampling-with-weightedrandomsampler) |
 | [Distance to the Previous and Next True, Vectorized](https://www.deep-ml.com/problems/2195) | medium | 2026-12-19 | [solution](problems/2195-distance-to-the-previous-and-next-true-vectorized) |
 | [Dropout in Train vs Eval Mode](https://www.deep-ml.com/problems/1230) | medium | 2026-12-22 | [solution](problems/1230-dropout-in-train-vs-eval-mode) |
 | [Exponential Moving Average of Model Weights](https://www.deep-ml.com/problems/1344) | medium | 2026-12-28 | [solution](problems/1344-exponential-moving-average-of-model-weights) |
